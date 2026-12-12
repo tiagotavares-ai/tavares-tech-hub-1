@@ -112,7 +112,7 @@ function App() {
                 src="/tiago.jpg"
                 alt="Tiago Tavares, fundador do Tavares Tech Hub"
                 loading="lazy"
-                className="w-36 h-36 md:w-44 md:h-44 rounded-full object-cover object-top border-4 border-blue-900 shadow-md"
+                className="w-36 h-36 md:w-44 md:h-44 rounded-full object-cover object-center border-4 border-blue-900 shadow-md"
               />
             </div>
             <div className="text-center md:text-left">
