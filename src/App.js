@@ -488,7 +488,13 @@ function App() {
               <Mail className="w-6 h-6 mx-auto mb-2 text-blue-300" />
               <h5 className="font-semibold mb-1">Contato</h5>
               <p className="text-blue-100">Tiago Tavares</p>
-              <p className="text-blue-100 text-sm">Especialista em Soluções Digitais</p>
+              <a
+                href="mailto:tiagotavares.marques89@gmail.com"
+                className="text-blue-100 hover:text-white transition-colors text-sm break-all"
+                data-testid="footer-email-link"
+              >
+                tiagotavares.marques89@gmail.com
+              </a>
             </div>
           </div>
 
