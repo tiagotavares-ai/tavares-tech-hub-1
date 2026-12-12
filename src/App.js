@@ -17,7 +17,10 @@ import {
   Check,
   Zap,
   Users,
-  Award
+  Award,
+  Clock,
+  Instagram,
+  AlertCircle
 } from 'lucide-react';
 
 const WHATSAPP_NUMBER = '5588982340081';
@@ -68,9 +71,24 @@ function App() {
                 data-testid="hero-cta-btn"
               >
                 <MessageSquare className="w-5 h-5" />
-                Fale Comigo Agora
+                Chamar no WhatsApp
               </a>
             </div>
+
+            {/* Horário de Atendimento no Hero */}
+            <div className="mt-6 bg-blue-950/60 border border-blue-700/60 rounded-xl p-4 max-w-md mx-auto text-sm text-blue-100 text-left">
+              <div className="flex items-center gap-2 font-semibold text-white mb-2 justify-center">
+                <Clock className="w-4 h-4 text-blue-300" />
+                <span>Atendimento pelo WhatsApp</span>
+              </div>
+              <p className="text-center">Segunda a sexta: 08:00 às 09:30</p>
+              <p className="text-center">Sábado: 14:00 às 17:00</p>
+              <p className="text-center">Domingo: 08:00 às 12:00 e 14:00 às 17:00</p>
+              <p className="text-center text-xs text-blue-200 mt-2">
+                Fora desse horário, deixe sua mensagem que eu respondo no próximo horário de atendimento.
+              </p>
+            </div>
+
             <div className="mt-8 flex flex-wrap justify-center gap-6 text-sm text-blue-100">
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4" />
@@ -85,10 +103,37 @@ function App() {
         </div>
       </section>
 
+      {/* Sobre o Tiago */}
+      <section className="py-12 md:py-16 bg-white border-b border-gray-100" data-testid="about-section">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-200">
+            <div className="flex-shrink-0">
+              <img
+                src="/tiago.jpg"
+                alt="Tiago Tavares, fundador do Tavares Tech Hub"
+                loading="lazy"
+                className="w-36 h-36 md:w-44 md:h-44 rounded-full object-cover object-top border-4 border-blue-900 shadow-md"
+              />
+            </div>
+            <div className="text-center md:text-left">
+              <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                <span>Sobre o Tiago</span>
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Tecnologia na prática para a nossa comunidade
+              </h3>
+              <p className="text-gray-700 leading-relaxed text-base md:text-lg">
+                Sou Tiago Tavares, de Mumbaba de Baixo, Massapê-CE. Estudo Análise e Desenvolvimento de Sistemas e uso inteligência artificial e tecnologia na prática para ajudar pessoas e pequenos negócios da nossa comunidade com celular, contas, documentos e organização digital, sem complicação.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Soluções Empresariais */}
       <section className="py-12 md:py-16 bg-gray-50" data-testid="business-solutions-section">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-10 md:mb-12">
+          <div className="text-center mb-8 md:mb-10">
             <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
               <Briefcase className="w-5 h-5" />
               <span className="font-semibold">Soluções Empresariais</span>
@@ -101,11 +146,18 @@ function App() {
             </p>
           </div>
 
+          {/* Nota Geral de Preços */}
+          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
+            <p>
+              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
+            </p>
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <ServiceCard
               icon={<Calculator className="w-8 h-8" />}
               title="Consultoria Fiscal"
-              description="Orientação completa sobre impostos e obrigações fiscais"
+              description="Orientação prática sobre impostos e obrigações fiscais"
               price="R$ 100"
               whatsappMessage="Olá! Gostaria de saber mais sobre a Consultoria Fiscal."
               testId="service-consultoria-fiscal"
@@ -114,7 +166,7 @@ function App() {
             <ServiceCard
               icon={<Zap className="w-8 h-8" />}
               title="Pacote Imersão Digital"
-              description="Presença digital completa para seu negócio"
+              description="Presença digital organizada para seu negócio"
               price="R$ 75"
               whatsappMessage="Olá! Gostaria de saber mais sobre o Pacote Imersão Digital."
               testId="service-imersao-digital"
@@ -123,7 +175,7 @@ function App() {
             <ServiceCard
               icon={<TrendingUp className="w-8 h-8" />}
               title="Fluxo de Caixa"
-              description="Controle financeiro organizado e estratégico"
+              description="Controle financeiro organizado do dinheiro que entra e sai do negócio no dia a dia"
               price="R$ 70"
               whatsappMessage="Olá! Gostaria de saber mais sobre o Fluxo de Caixa."
               testId="service-fluxo-caixa"
@@ -159,7 +211,7 @@ function App() {
             <ServiceCard
               icon={<Shield className="w-8 h-8" />}
               title="Regularização MEI/DASN"
-              description="Documentação e conformidade legal"
+              description="Documentação em dia e envio da DASN (declaração anual obrigatória do MEI)"
               price="R$ 40"
               whatsappMessage="Olá! Gostaria de saber mais sobre Regularização MEI/DASN."
               testId="service-mei-dasn"
@@ -180,7 +232,7 @@ function App() {
       {/* Assistência Técnica */}
       <section className="py-12 md:py-16 bg-white" data-testid="technical-support-section">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-10 md:mb-12">
+          <div className="text-center mb-8 md:mb-10">
             <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
               <Smartphone className="w-5 h-5" />
               <span className="font-semibold">Assistência Técnica</span>
@@ -193,11 +245,26 @@ function App() {
             </p>
           </div>
 
+          {/* Aviso de Segurança */}
+          <div className="max-w-3xl mx-auto mb-6 bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start gap-3 text-sm text-amber-950">
+            <AlertCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5" />
+            <p>
+              Desbloqueio de aparelho e recuperação de senhas e acessos são feitos somente para o próprio dono, com comprovação. Alguns resultados dependem de bancos, operadoras, plataformas ou órgãos públicos.
+            </p>
+          </div>
+
+          {/* Nota Geral de Preços */}
+          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
+            <p>
+              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
+            </p>
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <ServiceCard
               icon={<Unlock className="w-8 h-8" />}
               title="Desbloqueio de iPhone"
-              description="Desbloqueio profissional e seguro"
+              description="Desbloqueio com comprovação do dono"
               price="R$ 140"
               whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de iPhone."
               testId="service-desbloqueio-iphone"
@@ -207,7 +274,7 @@ function App() {
             <ServiceCard
               icon={<Smartphone className="w-8 h-8" />}
               title="Desbloqueio de Android"
-              description="Desbloqueio de aparelhos Android"
+              description="Desbloqueio de aparelhos Android com comprovação do dono"
               price="R$ 70"
               whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de Android."
               testId="service-desbloqueio-android"
@@ -234,7 +301,7 @@ function App() {
             <ServiceCard
               icon={<Zap className="w-8 h-8" />}
               title="Detox Digital e Otimização"
-              description="Limpeza e aceleração do sistema"
+              description="Limpeza de arquivos desnecessários e ajustes para deixar o celular mais leve e rápido"
               price="R$ 10"
               whatsappMessage="Olá! Gostaria de saber mais sobre Detox Digital."
               testId="service-detox-digital"
@@ -384,7 +451,7 @@ function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <div className="text-center">
               <MapPin className="w-6 h-6 mx-auto mb-2 text-blue-300" />
               <h5 className="font-semibold mb-1">Localização</h5>
@@ -396,10 +463,25 @@ function App() {
               <h5 className="font-semibold mb-1">WhatsApp</h5>
               <a 
                 href={whatsappLink('Olá! Gostaria de mais informações.')}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-blue-100 hover:text-white transition-colors"
                 data-testid="footer-whatsapp-link"
               >
                 (88) 98234-0081
+              </a>
+            </div>
+            <div className="text-center">
+              <Instagram className="w-6 h-6 mx-auto mb-2 text-blue-300" />
+              <h5 className="font-semibold mb-1">Instagram</h5>
+              <a 
+                href="https://instagram.com/tiago.consultoriatech"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-100 hover:text-white transition-colors"
+                data-testid="footer-instagram-link"
+              >
+                @tiago.consultoriatech
               </a>
             </div>
             <div className="text-center">
@@ -410,9 +492,23 @@ function App() {
             </div>
           </div>
 
+          {/* Horário de Atendimento no Rodapé */}
+          <div className="max-w-lg mx-auto mb-8 bg-blue-950/50 border border-blue-800 rounded-xl p-4 text-center text-sm text-blue-100">
+            <div className="flex items-center justify-center gap-2 font-semibold text-white mb-2">
+              <Clock className="w-4 h-4 text-blue-300" />
+              <span>Atendimento pelo WhatsApp</span>
+            </div>
+            <p>Segunda a sexta: 08:00 às 09:30</p>
+            <p>Sábado: 14:00 às 17:00</p>
+            <p>Domingo: 08:00 às 12:00 e 14:00 às 17:00</p>
+            <p className="text-xs text-blue-200 mt-2">
+              Fora desse horário, deixe sua mensagem que eu respondo no próximo horário de atendimento.
+            </p>
+          </div>
+
           <div className="text-center pt-8 border-t border-blue-800">
             <p className="text-blue-200">
-              © 2025 Tavares Tech Hub. Simplificando a vida através da tecnologia.
+              © 2026 Tavares Tech Hub. Simplificando a vida através da tecnologia.
             </p>
           </div>
         </div>
