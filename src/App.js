@@ -306,6 +306,16 @@ function App() {
               whatsappMessage="Olá! Gostaria de saber mais sobre Detox Digital."
               testId="service-detox-digital"
             />
+                            <ServiceCard
+              icon={<Shield className="w-8 h-8" />}
+              title="Detox Digital com Remoção de Vírus (Premium)"
+              description="Limpeza completa com remoção de vírus, aplicativos escondidos, anúncios e falsos alertas, deixando o celular mais leve, rápido e seguro."
+              price="R$ 25"
+              whatsappMessage="Olá! Gostaria de saber mais sobre o Detox Digital com Remoção de Vírus (Premium)."
+              testId="service-detox-digital-premium"
+              featured
+            />
+
           </div>
         </div>
       </section>
