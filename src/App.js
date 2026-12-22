@@ -274,13 +274,12 @@ function App() {
             <ServiceCard
               icon={<Smartphone className="w-8 h-8" />}
               title="Desbloqueio de Android"
-              description="Desbloqueio de aparelhos Android com comprovação do dono"
+              description="Desbloqueio de aparelhos Android somente com nota fiscal ou autorização expressa do proprietário do aparelho."
               price="R$ 70"
               whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de Android."
               testId="service-desbloqueio-android"
-            />
-
-            <ServiceCard
+                />
+                <ServiceCard
               icon={<Lock className="w-8 h-8" />}
               title="Recuperação de Senhas e Acessos"
               description="Recupere o acesso às suas contas: senha esquecida, conta Google bloqueada, WhatsApp tomado por golpe do código de verificação e proteção das contas em caso de celular roubado ou perdido. Valor de R$ 10 a R$ 100 conforme o caso. Recuperação de conta após golpe a partir de R$ 30. Somente para o dono da conta, com comprovação."
