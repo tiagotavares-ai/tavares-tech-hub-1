@@ -264,7 +264,7 @@ function App() {
             <ServiceCard
               icon={<Unlock className="w-8 h-8" />}
               title="Desbloqueio de iPhone"
-              description="Desbloqueio com comprovação do dono"
+              description="Desbloqueio somente com nota fiscal ou autorização expressa do proprietário do aparelho."
               price="R$ 200"
               whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de iPhone."
               testId="service-desbloqueio-iphone"
