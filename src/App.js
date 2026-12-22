@@ -347,7 +347,7 @@ function App() {
                 <Award className="w-12 h-12 text-blue-900 mx-auto mb-4" />
                 <h4 className="text-2xl font-bold text-gray-900 mb-2">Premium</h4>
                 <p className="text-gray-600 mb-4">Design exclusivo e diferenciado</p>
-                <div className="text-4xl font-bold text-blue-900">R$ 15</div>
+                <div className="text-4xl font-bold text-blue-900">R$ 20</div>
               </div>
               <ul className="space-y-3 mb-6">
                 <li className="flex items-start gap-2 text-gray-700">
