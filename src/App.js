@@ -265,7 +265,7 @@ function App() {
               icon={<Unlock className="w-8 h-8" />}
               title="Desbloqueio de iPhone"
               description="Desbloqueio com comprovação do dono"
-              price="R$ 140"
+              price="R$ 200"
               whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de iPhone."
               testId="service-desbloqueio-iphone"
               featured
@@ -283,7 +283,7 @@ function App() {
             <ServiceCard
               icon={<Lock className="w-8 h-8" />}
               title="Recuperação de Senhas e Acessos"
-              description="Recupere o acesso às suas contas"
+              description="Recupere o acesso às suas contas: senha esquecida, conta Google bloqueada, WhatsApp tomado por golpe do código de verificação e proteção das contas em caso de celular roubado ou perdido. Valor de R$ 10 a R$ 100 conforme o caso. Recuperação de conta após golpe a partir de R$ 30. Somente para o dono da conta, com comprovação."
               price="A partir de R$ 10"
               whatsappMessage="Olá! Gostaria de saber mais sobre Recuperação de Senhas."
               testId="service-recuperacao-senhas"
