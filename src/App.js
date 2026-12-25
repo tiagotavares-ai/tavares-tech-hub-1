@@ -59,7 +59,8 @@ function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="pt-24 pb-12 md:pt-32 md:pb-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white" data-testid="hero-section">
+      <section className="pt-24 pb-12 md:pt-32 md:pb-20 bg-gradient-to-br from-slate-950 via-blue-950 to-cyan-900 text-white" data-testid="hero-section">
+
         <div className="container mx-auto px-4 text-center">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl md:text-5xl font-bold mb-4 md:mb-6 leading-tight">
