@@ -20,7 +20,8 @@ import {
   Award,
   Clock,
   Instagram,
-  AlertCircle
+  AlertCircle,
+  Search
 } from 'lucide-react';
 
 const WHATSAPP_NUMBER = '5588982340081';
@@ -130,196 +131,7 @@ function App() {
         </div>
       </section>
 
-      {/* Soluções Empresariais */}
-      <section className="py-12 md:py-16 bg-gray-50" data-testid="business-solutions-section">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-8 md:mb-10">
-            <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
-              <Briefcase className="w-5 h-5" />
-              <span className="font-semibold">Soluções Empresariais</span>
-            </div>
-            <h3 className="text-2xl md:text-4xl font-bold text-gray-900 mb-3">
-              Gestão Estratégica para MEI e Pequenos Negócios
-            </h3>
-            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              Serviços especializados para organizar, profissionalizar e expandir seu negócio
-            </p>
-          </div>
-
-          {/* Nota Geral de Preços */}
-          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
-            <p>
-              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <ServiceCard
-              icon={<Calculator className="w-8 h-8" />}
-              title="Consultoria Fiscal"
-              description="Orientação prática sobre impostos e obrigações fiscais"
-              price="R$ 100"
-              whatsappMessage="Olá! Gostaria de saber mais sobre a Consultoria Fiscal."
-              testId="service-consultoria-fiscal"
-            />
-
-            <ServiceCard
-              icon={<Zap className="w-8 h-8" />}
-              title="Pacote Imersão Digital"
-              description="Presença digital organizada para seu negócio"
-              price="R$ 75"
-              whatsappMessage="Olá! Gostaria de saber mais sobre o Pacote Imersão Digital."
-              testId="service-imersao-digital"
-            />
-
-            <ServiceCard
-              icon={<TrendingUp className="w-8 h-8" />}
-              title="Fluxo de Caixa"
-              description="Controle financeiro organizado do dinheiro que entra e sai do negócio no dia a dia"
-              price="R$ 70"
-              whatsappMessage="Olá! Gostaria de saber mais sobre o Fluxo de Caixa."
-              testId="service-fluxo-caixa"
-            />
-
-            <ServiceCard
-              icon={<Users className="w-8 h-8" />}
-              title="Consultoria Administrativa"
-              description="Otimização de processos e gestão eficiente"
-              price="R$ 50"
-              whatsappMessage="Olá! Gostaria de saber mais sobre a Consultoria Administrativa."
-              testId="service-consultoria-admin"
-            />
-
-            <ServiceCard
-              icon={<MessageSquare className="w-8 h-8" />}
-              title="WhatsApp Business"
-              description="Configuração profissional para vendas"
-              price="R$ 60"
-              whatsappMessage="Olá! Gostaria de saber mais sobre o WhatsApp Business."
-              testId="service-whatsapp-business"
-            />
-
-            <ServiceCard
-              icon={<Palette className="w-8 h-8" />}
-              title="Logotipo + Slogan"
-              description="Identidade visual profissional"
-              price="R$ 60"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Logotipo + Slogan."
-              testId="service-logo-slogan"
-            />
-
-            <ServiceCard
-              icon={<Shield className="w-8 h-8" />}
-              title="Regularização MEI/DASN"
-              description="Documentação em dia e envio da DASN (declaração anual obrigatória do MEI)"
-              price="R$ 40"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Regularização MEI/DASN."
-              testId="service-mei-dasn"
-            />
-
-            <ServiceCard
-              icon={<Palette className="w-8 h-8" />}
-              title="Arte para Posts"
-              description="Design profissional para redes sociais"
-              price="R$ 10"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Arte para Posts."
-              testId="service-arte-posts"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Assistência Técnica */}
-      <section className="py-12 md:py-16 bg-white" data-testid="technical-support-section">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-8 md:mb-10">
-            <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
-              <Smartphone className="w-5 h-5" />
-              <span className="font-semibold">Assistência Técnica</span>
-            </div>
-            <h3 className="text-2xl md:text-4xl font-bold text-gray-900 mb-3">
-              Soluções Técnicas em Software e Acessos
-            </h3>
-            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              Recuperação, desbloqueio e otimização de dispositivos
-            </p>
-          </div>
-
-          {/* Aviso de Segurança */}
-          <div className="max-w-3xl mx-auto mb-6 bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start gap-3 text-sm text-amber-950">
-            <AlertCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5" />
-            <p>
-              Desbloqueio de aparelho e recuperação de senhas e acessos são feitos somente para o próprio dono, com comprovação. Alguns resultados dependem de bancos, operadoras, plataformas ou órgãos públicos.
-            </p>
-          </div>
-
-          {/* Nota Geral de Preços */}
-          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
-            <p>
-              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <ServiceCard
-              icon={<Unlock className="w-8 h-8" />}
-              title="Desbloqueio de iPhone"
-              description="Desbloqueio somente com nota fiscal ou autorização expressa do proprietário do aparelho."
-              price="R$ 200"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de iPhone."
-              testId="service-desbloqueio-iphone"
-              featured
-            />
-
-            <ServiceCard
-              icon={<Smartphone className="w-8 h-8" />}
-              title="Desbloqueio de Android"
-              description="Desbloqueio de aparelhos Android somente com nota fiscal ou autorização expressa do proprietário do aparelho."
-              price="R$ 70"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de Android."
-              testId="service-desbloqueio-android"
-                />
-                <ServiceCard
-              icon={<Lock className="w-8 h-8" />}
-              title="Recuperação de Senhas e Acessos"
-              description="Recupere o acesso às suas contas: senha esquecida, conta Google bloqueada, WhatsApp tomado por golpe do código de verificação e proteção das contas em caso de celular roubado ou perdido. Valor de R$ 10 a R$ 100 conforme o caso. Recuperação de conta após golpe a partir de R$ 30. Somente para o dono da conta, com comprovação."
-              price="A partir de R$ 10"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Recuperação de Senhas."
-              testId="service-recuperacao-senhas"
-            />
-
-            <ServiceCard
-              icon={<Shield className="w-8 h-8" />}
-              title="Abertura de Contas e Seguros"
-              description="Auxílio em cadastros e seguros digitais"
-              price="A partir de R$ 25"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Abertura de Contas."
-              testId="service-abertura-contas"
-            />
-
-            <ServiceCard
-              icon={<Zap className="w-8 h-8" />}
-              title="Detox Digital e Otimização"
-              description="Limpeza de arquivos desnecessários e ajustes para deixar o celular mais leve e rápido"
-              price="R$ 10"
-              whatsappMessage="Olá! Gostaria de saber mais sobre Detox Digital."
-              testId="service-detox-digital"
-            />
-                            <ServiceCard
-              icon={<Shield className="w-8 h-8" />}
-              title="Detox Digital com Remoção de Vírus (Premium)"
-              description="Limpeza completa com remoção de vírus, aplicativos escondidos, anúncios e falsos alertas, deixando o celular mais leve, rápido e seguro."
-              price="R$ 25"
-              whatsappMessage="Olá! Gostaria de saber mais sobre o Detox Digital com Remoção de Vírus (Premium)."
-              testId="service-detox-digital-premium"
-              featured
-            />
-
-          </div>
-        </div>
-      </section>
-
-      {/* Papelaria Digital */}
+      {/* 1. Papelaria Digital - Currículos Profissionais */}
       <section className="py-12 md:py-16 bg-gray-50" data-testid="digital-stationery-section">
         <div className="container mx-auto px-4">
           <div className="text-center mb-10 md:mb-12">
@@ -446,7 +258,236 @@ function App() {
           </div>
         </div>
       </section>
+      {/* 2. Serviços Mais Procurados */}
+      <section className="py-12 md:py-16 bg-white" data-testid="most-requested-section">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-8 md:mb-10">
+            <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
+              <Zap className="w-5 h-5" />
+              <span className="font-semibold">Serviços Mais Procurados</span>
+            </div>
+            <h3 className="text-2xl md:text-4xl font-bold text-gray-900 mb-3">
+              Soluções Rápidas para o Dia a Dia
+            </h3>
+            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+              Os serviços mais solicitados para celular, contas e divulgação
+            </p>
+          </div>
 
+          {/* Aviso de Segurança */}
+          <div className="max-w-3xl mx-auto mb-6 bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start gap-3 text-sm text-amber-950">
+            <AlertCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5" />
+            <p>
+              Desbloqueio de aparelho e recuperação de senhas e acessos são feitos somente para o próprio dono, com comprovação. Alguns resultados dependem de bancos, operadoras, plataformas ou órgãos públicos.
+            </p>
+          </div>
+
+          {/* Nota Geral de Preços */}
+          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
+            <p>
+              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <ServiceCard
+              icon={<Lock className="w-8 h-8" />}
+              title="Recuperação de Senhas e Acessos"
+              description="Recupere o acesso às suas contas: senha esquecida, conta Google bloqueada, WhatsApp tomado por golpe do código de verificação e proteção das contas em caso de celular roubado ou perdido. Valor de R$ 10 a R$ 100 conforme o caso. Recuperação de conta após golpe a partir de R$ 30. Somente para o dono da conta, com comprovação."
+              price="A partir de R$ 10"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Recuperação de Senhas."
+              testId="service-recuperacao-senhas"
+            />
+
+            <ServiceCard
+              icon={<Zap className="w-8 h-8" />}
+              title="Detox Digital e Otimização"
+              description="Limpeza de arquivos desnecessários e ajustes para deixar o celular mais leve e rápido"
+              price="R$ 10"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Detox Digital."
+              testId="service-detox-digital"
+            />
+
+            <ServiceCard
+              icon={<Shield className="w-8 h-8" />}
+              title="Detox Digital com Remoção de Vírus (Premium)"
+              description="Limpeza completa com remoção de vírus, aplicativos escondidos, anúncios e falsos alertas, deixando o celular mais leve, rápido e seguro."
+              price="R$ 25"
+              whatsappMessage="Olá! Gostaria de saber mais sobre o Detox Digital com Remoção de Vírus (Premium)."
+              testId="service-detox-digital-premium"
+              featured
+            />
+
+            <ServiceCard
+              icon={<Palette className="w-8 h-8" />}
+              title="Arte para Posts"
+              description="Design profissional para redes sociais"
+              price="R$ 10"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Arte para Posts."
+              testId="service-arte-posts"
+            />
+
+            <ServiceCard
+              icon={<Search className="w-8 h-8" />}
+              title="Pesquisa de preços"
+              description="Pesquisa de preços sob consulta"
+              whatsappMessage="Olá! Gostaria de saber mais sobre a pesquisa de preços."
+              testId="service-pesquisa-precos"
+            />
+          </div>
+        </div>
+      </section>
+      {/* 3. Soluções Empresariais */}
+      <section className="py-12 md:py-16 bg-gray-50" data-testid="business-solutions-section">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-8 md:mb-10">
+            <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
+              <Briefcase className="w-5 h-5" />
+              <span className="font-semibold">Soluções Empresariais</span>
+            </div>
+            <h3 className="text-2xl md:text-4xl font-bold text-gray-900 mb-3">
+              Gestão Estratégica para MEI e Pequenos Negócios
+            </h3>
+            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+              Serviços especializados para organizar, profissionalizar e expandir seu negócio
+            </p>
+          </div>
+
+          {/* Nota Geral de Preços */}
+          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
+            <p>
+              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <ServiceCard
+              icon={<Calculator className="w-8 h-8" />}
+              title="Consultoria Fiscal"
+              description="Orientação prática sobre impostos e obrigações fiscais"
+              price="R$ 100"
+              whatsappMessage="Olá! Gostaria de saber mais sobre a Consultoria Fiscal."
+              testId="service-consultoria-fiscal"
+            />
+
+            <ServiceCard
+              icon={<Zap className="w-8 h-8" />}
+              title="Pacote Imersão Digital"
+              description="Presença digital organizada para seu negócio"
+              price="R$ 75"
+              whatsappMessage="Olá! Gostaria de saber mais sobre o Pacote Imersão Digital."
+              testId="service-imersao-digital"
+            />
+
+            <ServiceCard
+              icon={<TrendingUp className="w-8 h-8" />}
+              title="Fluxo de Caixa"
+              description="Controle financeiro organizado do dinheiro que entra e sai do negócio no dia a dia"
+              price="R$ 70"
+              whatsappMessage="Olá! Gostaria de saber mais sobre o Fluxo de Caixa."
+              testId="service-fluxo-caixa"
+            />
+
+            <ServiceCard
+              icon={<Users className="w-8 h-8" />}
+              title="Consultoria Administrativa"
+              description="Otimização de processos e gestão eficiente"
+              price="R$ 50"
+              whatsappMessage="Olá! Gostaria de saber mais sobre a Consultoria Administrativa."
+              testId="service-consultoria-admin"
+            />
+
+            <ServiceCard
+              icon={<MessageSquare className="w-8 h-8" />}
+              title="WhatsApp Business"
+              description="Configuração profissional para vendas"
+              price="R$ 60"
+              whatsappMessage="Olá! Gostaria de saber mais sobre o WhatsApp Business."
+              testId="service-whatsapp-business"
+            />
+
+            <ServiceCard
+              icon={<Palette className="w-8 h-8" />}
+              title="Logotipo + Slogan"
+              description="Identidade visual profissional"
+              price="R$ 60"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Logotipo + Slogan."
+              testId="service-logo-slogan"
+            />
+
+            <ServiceCard
+              icon={<Shield className="w-8 h-8" />}
+              title="Regularização MEI/DASN"
+              description="Documentação em dia e envio da DASN (declaração anual obrigatória do MEI)"
+              price="R$ 40"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Regularização MEI/DASN."
+              testId="service-mei-dasn"
+            />
+          </div>
+        </div>
+      </section>
+      {/* 4. Assistência Técnica (Outros Serviços e Desbloqueios no final) */}
+      <section className="py-12 md:py-16 bg-white" data-testid="technical-support-section">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-8 md:mb-10">
+            <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full mb-4">
+              <Smartphone className="w-5 h-5" />
+              <span className="font-semibold">Assistência Técnica</span>
+            </div>
+            <h3 className="text-2xl md:text-4xl font-bold text-gray-900 mb-3">
+              Soluções Técnicas em Software e Acessos
+            </h3>
+            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+              Recuperação, desbloqueio e otimização de dispositivos
+            </p>
+          </div>
+
+          {/* Aviso de Segurança */}
+          <div className="max-w-3xl mx-auto mb-6 bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start gap-3 text-sm text-amber-950">
+            <AlertCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5" />
+            <p>
+              Desbloqueio de aparelho e recuperação de senhas e acessos são feitos somente para o próprio dono, com comprovação. Alguns resultados dependem de bancos, operadoras, plataformas ou órgãos públicos.
+            </p>
+          </div>
+
+          {/* Nota Geral de Preços */}
+          <div className="max-w-3xl mx-auto mb-10 bg-blue-50 border border-blue-200 rounded-xl p-4 text-center text-sm text-blue-950">
+            <p>
+              Os valores marcados como a partir de dependem da avaliação do caso. O valor final e o prazo são combinados antes do início do serviço.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <ServiceCard
+              icon={<Shield className="w-8 h-8" />}
+              title="Abertura de Contas e Seguros"
+              description="Auxílio em cadastros e seguros digitais"
+              price="A partir de R$ 25"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Abertura de Contas."
+              testId="service-abertura-contas"
+            />
+
+            <ServiceCard
+              icon={<Smartphone className="w-8 h-8" />}
+              title="Desbloqueio de Android"
+              description="Desbloqueio de aparelhos Android somente com nota fiscal ou autorização expressa do proprietário do aparelho."
+              price="R$ 70"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de Android."
+              testId="service-desbloqueio-android"
+            />
+
+            <ServiceCard
+              icon={<Unlock className="w-8 h-8" />}
+              title="Desbloqueio de iPhone"
+              description="Desbloqueio somente com nota fiscal ou autorização expressa do proprietário do aparelho."
+              price="R$ 200"
+              whatsappMessage="Olá! Gostaria de saber mais sobre Desbloqueio de iPhone."
+              testId="service-desbloqueio-iphone"
+              featured
+            />
+          </div>
+        </div>
+      </section>
       {/* Footer */}
       <footer className="bg-blue-900 text-white py-12" data-testid="footer-section">
         <div className="container mx-auto px-4">
@@ -543,14 +584,16 @@ const ServiceCard = ({ icon, title, description, price, whatsappMessage, testId,
       <div className="text-blue-900 mb-4">{icon}</div>
       <h4 className="text-xl font-bold text-gray-900 mb-2">{title}</h4>
       <p className="text-gray-600 mb-4 text-sm leading-relaxed">{description}</p>
-      <div className="text-2xl font-bold text-blue-900 mb-4">{price}</div>
+      {price && (
+        <div className="text-2xl font-bold text-blue-900 mb-4">{price}</div>
+      )}
       <a
         href={whatsappLink(whatsappMessage)}
         target="_blank"
         rel="noopener noreferrer"
         className={`block w-full py-3 rounded-lg transition-colors font-semibold text-center ${
           featured 
-            ? 'bg-blue-900 text-white hover:bg-blue-800' 
+                      ? 'bg-blue-900 text-white hover:bg-blue-800' 
             : 'bg-gray-900 text-white hover:bg-gray-800'
         }`}
         data-testid={`${testId}-btn`}
