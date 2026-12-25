@@ -37,7 +37,12 @@ function App() {
       <header className="fixed top-0 left-0 right-0 bg-white shadow-sm z-50">
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
           <div className="flex items-center gap-2">
-            <Zap className="text-blue-900 w-6 h-6" />
+            <img
+  src="/1798174137450.png"
+  alt="Logo Tavares Tech Hub"
+  className="w-10 h-10 object-contain"
+/>
+
             <h1 className="text-lg md:text-xl font-bold text-blue-900">Tavares Tech Hub</h1>
           </div>
           <a
